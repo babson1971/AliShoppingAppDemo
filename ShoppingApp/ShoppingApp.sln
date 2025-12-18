@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34902.65
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ShopConsoleApp", "ConsoleApp1\ShopConsoleApp.csproj", "{13AAB658-D007-4949-8D77-358302F4B50B}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ShoppinAppTests", "ShoppinAppTests\ShoppinAppTests.csproj", "{27C5046F-01B1-4E46-B00B-5B183FE33FE3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{13AAB658-D007-4949-8D77-358302F4B50B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{13AAB658-D007-4949-8D77-358302F4B50B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{13AAB658-D007-4949-8D77-358302F4B50B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{13AAB658-D007-4949-8D77-358302F4B50B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{27C5046F-01B1-4E46-B00B-5B183FE33FE3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{27C5046F-01B1-4E46-B00B-5B183FE33FE3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{27C5046F-01B1-4E46-B00B-5B183FE33FE3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{27C5046F-01B1-4E46-B00B-5B183FE33FE3}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {688A9065-5936-4DD1-B67D-665715C7EAED}
+	EndGlobalSection
+EndGlobal
